@@ -1,0 +1,12 @@
+[workspace]
+resolver = "2"
+members = ["crates/carbonterminal"]
+
+[workspace.package]
+edition = "2021"
+license = "MIT"
+version = "0.1.0"
+
+[workspace.dependencies]
+portable-pty = "0.9"
+vt100 = "0.18"

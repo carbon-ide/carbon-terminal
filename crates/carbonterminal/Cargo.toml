@@ -1,0 +1,11 @@
+[package]
+name = "carbonterminal"
+edition.workspace = true
+license.workspace = true
+version.workspace = true
+description = "Connect to an installed zsh over a PTY"
+publish = false
+
+[dependencies]
+portable-pty.workspace = true
+vt100.workspace = true
